@@ -1,0 +1,3 @@
+{"title":"Website Security Audit","type":"object","schemaVersion":1,"properties":{
+"urls":{"title":"Websites","type":"array","editor":"stringList","description":"One site per line, e.g. example.com or https://example.com/page.","prefill":["github.com","example.com"]}},
+"required":["urls"]}
